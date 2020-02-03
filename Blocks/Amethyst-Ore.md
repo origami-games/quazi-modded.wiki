@@ -11,7 +11,7 @@ The Amethyst Ore block itself (rather than its Amethyst drops) can be obtained b
 ### Crafting Ingredient
 | Name | Ingredients | [Crafting](https://minecraft.gamepedia.com/Crafting) Recipe |
 | --- | --- | --- |
-| [Amethyst](Items/Amethyst) | Amethyst Ore | <img src="https://github.com/origami-games/quazi-modded/wikis/resources/images/amethyst_recipe_furnace.png?raw=true"/> |
+| [Amethyst](Items/Amethyst) | Amethyst Ore | <img src="https://github.com/origami-games/quazi-modded/wiki/resources/images/amethyst_recipe_furnace.png"/> |
 
 ## Issues
 Issues relating to 'Amethyst Ore' can be found on the [issue tracker](https://github.com/origami-games/quazi-modded/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Amethyst%20Ore).

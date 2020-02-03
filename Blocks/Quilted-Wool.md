@@ -1,10 +1,10 @@
-<img src="https://github.com/origami-games/quazi-modded/wikis/resources/images/quilted_wool_inventory_all.png?raw=true" align="right" width=240px/>
+<img src="https://github.com/origami-games/quazi-modded/wiki/resources/images/quilted_wool_inventory_all.png?raw=true" align="right" width=240px/>
 
 ## Obtaining
 ### Crafting
 | Ingredients | [Crafting](https://minecraft.gamepedia.com/Crafting) Recipe |
 | --- | --- |
-| [Wool](https://minecraft.gamepedia.com/Wool), [String](https://minecraft.gamepedia.com/String) | <img src="https://github.com/origami-games/quazi-modded/wikis/resources/images/quilted_wool_recipe.png?raw=true"/> |
+| [Wool](https://minecraft.gamepedia.com/Wool), [String](https://minecraft.gamepedia.com/String) | <img src="https://github.com/origami-games/quazi-modded/wiki/resources/images/quilted_wool_recipe.png"/> |
 
 ## Usage
 Quilted Wool's primary usage is as a decorative block.

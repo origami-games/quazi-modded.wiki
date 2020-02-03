@@ -11,14 +11,14 @@
 ### Smelting
 | Ingredients | [Smelting](https://minecraft.gamepedia.com/Smelting) Recipe |
 | --- | --- |
-| [Lead Ore](Blocks/Lead-Ore) + Any fuel | <img src="https://github.com/origami-games/quazi-modded/wikis/resources/images/lead_ingot_recipe_furnace.png?raw=true"/> |
+| [Lead Ore](Blocks/Lead-Ore) + Any fuel | <img src="https://github.com/origami-games/quazi-modded/wiki/resources/images/lead_ingot_recipe_furnace.png"/> |
 
 ## Usage
 ### Crafting Ingredient
 | Name | Ingredients | [Crafting](https://minecraft.gamepedia.com/Crafting) Recipe |
 | --- | --- | --- |
 | [Lead Block](Blocks/Lead-Block) | Lead Ingot | <img src="<recipe>"/> |
-| [Lead Helmet](https://minecraft.gamepedia.com/Helmet) | Lead Ingot | <img src="https://github.com/origami-games/quazi-modded/wikis/resources/images/lead_helmet_recipe.png?raw=true"/> |
+| [Lead Helmet](https://minecraft.gamepedia.com/Helmet) | Lead Ingot | <img src="https://github.com/origami-games/quazi-modded/wiki/resources/images/lead_helmet_recipe.png"/> |
 
 ## Issues
 Issues relating to 'Lead Ingot' can be found on the [issue tracker](https://github.com/origami-games/quazi-modded/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Lead%20Ingot).

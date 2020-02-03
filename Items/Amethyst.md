@@ -10,7 +10,7 @@
 ### Smelting
 | Ingredients | [Smelting](https://minecraft.gamepedia.com/Smelting) Recipe |
 | --- | --- |
-| [Amethyst Ore](Blocks/Amethyst-Ore) | <img src="https://github.com/origami-games/quazi-modded/wikis/resources/images/amethyst_recipe_furnace.png?raw=true"/> |
+| [Amethyst Ore](Blocks/Amethyst-Ore) | <img src="https://github.com/origami-games/quazi-modded/wiki/resources/images/amethyst_recipe_furnace.png"/> |
 
 ## Usage
 ### Crafting Ingredient
